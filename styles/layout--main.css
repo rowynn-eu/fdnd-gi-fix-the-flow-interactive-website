@@ -56,6 +56,9 @@ main {
         label {
             input {
                 flex-basis: 100;
+                &::placeholder {
+                    color: var(--fg-2);
+                }
             }
             span {
             font-family: 'Geist';
