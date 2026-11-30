@@ -1,23 +1,56 @@
-# Interactive Website
+# Gemeenteniconen.nl Redesign - Corporate Identity
 
-Ontwerp en maak een interactieve website voor een opdrachtgever.
+Ontwerp en maak een interactieve website voor een opdrachtgever
 
-De instructie vind je in: [WIKI](https://github.com/fdnd-task/fix-the-flow-interactive-website/wiki)
+--- 
+**Live-Link**: https://rowynn-eu.github.io/fdnd-gi-fix-the-flow-interactive-website/  
 
-# Titel
-<!-- Geef je project een titel en schrijf in één zin wat het is -->
+Versie 3: https://rowynn-eu.github.io/fdnd-gi-look-and-feel-corporate-identity/  
+Versie 2: https://rowynn-eu.github.io/fdnd-gi-all-human-accessible-website/  
+Versie 1: https://rowynn-eu.github.io/fdnd-gi-client-website/  
+
+## Inhoudsopgave
+
+  * [Beschrijving](#beschrijving) 
+  * [Gebruik](#gebruik) 
+  * [Kenmerken](#kenmerken) 
+  * [Bronnen](#bronnen) 
+  * [Licentie](#licentie) 
 
 ## Beschrijving
-<!-- In de Beschrijving staat hoe je project er uit ziet, hoe het werkt en wat je er mee kan. -->
-<!-- Voeg een mooie poster visual toe 📸 -->
-<!-- Voeg een link toe naar Github Pages 🌐-->
+Voor OpenGemeenten heb ik een nieuwe ontwerp gemaakt.
+
+## Gebruik
+De website is bedoeld voor ontwikkelaars, ontwerpers, en mensen die verantwoordelijk zijn voor overheidscommunicatie. Op de website kan je **open** en **rechtenvrije** iconen vinden, vergelijken en downloaden. Als secundaire functie kan je ook illustraties vinden die de gebruiker kan stijlen naar hun eigen huisstijl. 
+
 
 ## Kenmerken
-<!-- Bij Kenmerken staat welke technieken zijn gebruikt en hoe. Wat is de HTML structuur? Wat zijn de belangrijkste dingen in CSS? Wat is er met JS gedaan en hoe? -->
+De website is gebouwd met [HTML](#HTML), [CSS](#CSS) en [JavaScript](#JavaScript), en bestaat uit acht pagina's. De inhoud van de website is vergelijkbaar met die van de opdrachtgever, alleen conform hun wensen hun [feature-wishlist](https://github.com/fdnd-agency/gemeenteniconen.nl/wiki/Design-Challenge#feature-wishlist).
+
+### HTML
+
+#### 
+
+### CSS
+
+#### UI
+
+### JavaScript
 
 ## Bronnen
 
 ## Licentie
 
-This project is licensed under the terms of the [MIT license](./LICENSE).
+De instructie vind je in: [WIKI](https://github.com/fdnd-task/look-and-feel-corporate-identity/wiki)
 
+## Definition of done
+
+Deze opdracht is done als:
+
+- [ ] Je hebt aan de hand van een user story en wireflow een interactie ontworpen
+- [ ] Je hebt een interactie met HTML, CSS en JS gebouwd volgens het 3 stappenplan
+- [ ] Je hebt aan de hand van een testplan een user test gedaan, de testresultaten gebruikt voor een nieuwe versie, en opnieuw getest
+- [ ] Je hebt de ontwerpkeuzes voor jouw UI gedocumenteerd in de Readme
+- [ ] Je hebt de feedback van de opdrachtgever uit sprint 4 verwerkt en deze getest voor eindgebruikers en je project gepresenteerd tijdens de laatste sprint review
+
+This project is licensed under the terms of the [MIT license](./LICENSE).
