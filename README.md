@@ -41,9 +41,9 @@ De website is gebouwd met [HTML](#HTML), [CSS](#CSS) en [JavaScript](#JavaScript
 
 ## Licentie
 
-De instructie vind je in: [WIKI](https://github.com/fdnd-task/look-and-feel-corporate-identity/wiki)
+De instructie vind je in: [WIKI](https://github.com/fdnd-task/fix-the-flow-interactive-website/wiki)
 
-## Definition of done
+**Definitions of done**
 
 Deze opdracht is done als:
 
