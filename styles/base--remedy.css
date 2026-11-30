@@ -1,0 +1,146 @@
+
+
+@layer styleguide, base;
+
+@layer base {
+    /* ********** */
+    /* MARK: BASE */
+    /* ********** */
+
+    *, ::before, ::after {
+        box-sizing: border-box;
+    }
+
+    html {
+        --outline: #e09252;
+    }
+
+    body {
+        display: grid;
+        min-height: 100dvh;
+        grid-template-rows: auto 1fr auto;;
+        margin: 0;
+
+        & main {
+            margin: 1rem;
+        }
+    }
+
+    img, picture, svg {
+        display: block;
+    }
+
+    img, svg {
+        max-width: 100%;
+        height: auto;
+    }
+
+
+    :is(article, section) a:not(.button) {
+        color: color-mix(in srgb, var(--accent) 30%, var(--fg-0) 70%);
+
+        &:focus {
+            color: var(--fg-0);
+        }
+    }
+
+    a.button, header a {
+        text-decoration: none;
+        &:hover, &:focus {
+            text-decoration: underline;
+        }
+    }
+
+    fieldset,legend, input {
+        font-family:'Geist';
+    }
+
+    /* *********** */
+    /* MARK: KLEUR */
+    /* *********** */
+
+    path {
+        fill: var(--fg-0);
+    }
+
+
+    ::selection {
+        color: var(--accent-text);
+        background: var(--accent);
+    }
+
+    :focus, :focus-visible {
+        outline-width: 0.1em;
+        outline-color: var(--outline);
+        outline-offset: 0.1em;
+    }
+
+    .button {
+        font-family: 'Geist';
+    }
+
+    .card {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        padding: var(--spacing-sm);
+        transition-duration: 0.125s;
+        
+        border-radius: var(--rounded-xs);
+        border: none;
+
+        background-color: var(--bg-1);
+        width: 8rem;
+        height: 8rem;
+
+        > svg, img {
+            fill: var(--fg-0);
+            aspect-ratio: 1 / 1;
+            width: 50%;
+            height: 50%;
+        }
+
+        &:hover, &:focus {
+            box-shadow: 0.25rem 0.25rem 0rem 0rem var(--accent);
+            translate: 0 -0.25rem;
+        }
+    }
+}
+
+    /* **************** */
+    /* MARK: STYLEGUIDE */
+    /* **************** */
+
+@layer styleguide {
+    
+    :is(button, .button) {
+        appearance: none;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: var(--spacing-sm);
+        border: none;
+        border-radius: var(--rounded-xs);
+        transition-property: translate;
+        transition-duration: 0.125s;
+
+        &:hover,
+        &:focus {
+            text-decoration-line: underline;
+            translate: 0 -2px;
+        }
+    }
+
+    h1, .heading-large {
+        font-size: clamp(1.5rem, 1.2241rem + 1.3793vw, 2rem);
+    }
+
+    h2, .heading-medium {
+        font-size: clamp(1.125rem, 0.9181rem + 1.0345vw, 1.5rem);
+    }
+
+    h3, .heading-small {
+        font-size: clamp(1rem, 0.931rem + 0.3448vw, 1.125rem);
+    }
+}

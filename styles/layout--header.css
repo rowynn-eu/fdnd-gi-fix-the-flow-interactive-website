@@ -1,0 +1,171 @@
+
+
+header {
+
+    /* ************* */
+    /* MARK: STYLING */
+    /* ************* */
+    --accent-muted-alt:light-dark(#485364, #486ddb);
+    z-index: 10;
+
+    color: inherit;
+    background-color: inherit;
+
+    padding-top: var(--spacing-md);
+
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 1em;
+
+    position: sticky;
+    top: 0;
+
+    border-bottom: 1px solid var(--fg-0);
+
+    picture {
+        width: clamp(8rem, 6.5455rem + 7.2727vw, 12rem);
+        height: auto;
+        flex-basis: 90%;
+        margin-left: var(--spacing-md);
+    }
+    /* ************* */
+    /* MARK: BUTTONS */
+    /* ************* */
+
+    .button-menu, .button-github {
+        color: var(--accent-text);
+        background-color: var(--accent-muted-alt);
+        height: 40px;
+        width: 120px;
+    }
+
+
+    .button-github::before {
+        scale:0.9;
+    }
+
+    .button-menu {
+        background-color: var(--accent);
+        z-index: 30;
+        flex-basis: 10%;
+        margin-right:var(--spacing-sm);
+    }
+
+
+    /* ********* */
+    /* MARK: NAV */
+    /* ********* */
+
+    nav {
+        z-index: 20;
+        display: grid;
+        grid-template-columns: repeat(auto-fit, 120px);
+        /* grid-template-rows: repeat(auto, 110px); */
+        column-gap: var(--spacing-md);
+        row-gap: var(--spacing-sm);
+        justify-content: center;
+
+        background-color: var(--accent);
+
+        flex-basis: 100%;
+        flex-grow: 1;
+        transition-duration: 0.125s;
+
+        overflow: hidden;
+
+        visibility: hidden;
+        max-height: 0;
+        padding: 0;
+
+        & > a {
+            font-family: 'Geist';
+            color: var(--accent-text);
+            background-color: var(--accent-muted-alt);
+
+            min-width: 110px;
+            height: 40px;
+            text-align:center;
+            justify-content: center;
+            align-items: center;
+            padding: var(--spacing-sm);
+            transition-property: translate;
+            transition-duration: 0.125s;
+            
+            border-radius: var(--rounded-xs);
+            border: none;
+
+            &:hover, &:focus {
+                translate: 0 -2px;
+            }
+        }
+    }
+
+    .is-open {
+        border-top: 1px solid var(--fg-0);
+        visibility: visible;
+        max-height: unset;
+        padding: var(--spacing-md);
+    }
+    /* ************* */
+    /* MARK: @MEDIA */
+    /* ************* */
+
+
+    @media (min-width: 900px) {
+
+        padding-top: var(--spacing-sm);
+        padding-bottom: var(--spacing-sm);
+
+        picture {
+            flex-basis: none;
+        }
+
+        button[id="mobileMenu"] {
+            display: none;
+        }
+
+        nav {
+            visibility: visible;
+            max-height: unset;
+            flex-basis: 0%;
+
+            background-color: unset;
+            transition-duration: 0;
+            
+            display: grid;
+            grid-template-columns: repeat(6, 1fr);
+            align-items: center;
+
+            .button-github {
+                background-color: var(--accent);
+                width: fit-content;
+                height: fit-content;
+                padding: var(--spacing-xs);
+                margin-left: auto;
+                margin-right: var(--spacing-md);
+            }
+
+            & > a {
+                color: var(--fg-0);
+                background-color: unset;
+
+                padding: unset;
+                height: fit-content;
+                width: fit-content;
+
+                &:hover, &:focus {
+                    translate: unset;
+                }
+            }
+
+        }
+
+    }
+
+    @media (min-width: 1000px) {
+        nav {
+            max-width: 800px;
+        }
+    }
+}
