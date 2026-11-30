@@ -1,13 +1,13 @@
 # Gemeenteniconen.nl Redesign - Corporate Identity
 
 Ontwerp en maak een interactieve website voor een opdrachtgever
-
---- 
 **Live-Link**: https://rowynn-eu.github.io/fdnd-gi-fix-the-flow-interactive-website/  
 
-Versie 3: https://rowynn-eu.github.io/fdnd-gi-look-and-feel-corporate-identity/  
-Versie 2: https://rowynn-eu.github.io/fdnd-gi-all-human-accessible-website/  
-Versie 1: https://rowynn-eu.github.io/fdnd-gi-client-website/  
+
+--- 
+Sprint 3: https://rowynn-eu.github.io/fdnd-gi-look-and-feel-corporate-identity/  
+Sprint 2: https://rowynn-eu.github.io/fdnd-gi-all-human-accessible-website/  
+Sprint 1: https://rowynn-eu.github.io/fdnd-gi-client-website/  
 
 ## Inhoudsopgave
 
