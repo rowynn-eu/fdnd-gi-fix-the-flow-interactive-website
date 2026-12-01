@@ -27,8 +27,8 @@ main > section:nth-of-type(2) {
             border-radius: var(--rounded-xs);
             
             transition:
-                transform 0.125s ease,
-                box-shadow 0.125s ease;
+                transform var(--duration) ease,
+                box-shadow var(--duration) ease;
 
             text-decoration: none;
             &:hover, &:focus {

@@ -70,7 +70,7 @@ header {
 
         flex-basis: 100%;
         flex-grow: 1;
-        transition-duration: 0.125s;
+        transition-duration: var(--duration);
 
         overflow: hidden;
 
@@ -90,7 +90,7 @@ header {
             align-items: center;
             padding: var(--spacing-sm);
             transition-property: translate;
-            transition-duration: 0.125s;
+            transition-duration: var(--duration);
             
             border-radius: var(--rounded-xs);
             border: none;
