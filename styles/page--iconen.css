@@ -1,0 +1,261 @@
+main > section:nth-of-type(2) {
+
+    /* ********************** */
+    /* MARK: VARIANT :CHECKED */
+    /* ********************** */
+
+
+    &:has(input[value="regular"]:not(:checked)) .icons-regular,
+    &:has(input[value="line"]:not(:checked)) .icons-line,
+    &:has(input[value="fill"]:not(:checked)) .icons-fill,
+    &:has(input[value="diapositive"]:not(:checked)) .icons-diapositive {
+        display: none;
+    }
+
+    &:has(input[value="z-a"]:checked) ul {
+        direction:rtl;
+        justify-content: end;
+    }
+
+    .duurzaam, .werkzaken, .burgerzaken, .ondersteuning, .buurtzaken, .meldingen, .informatief {
+        display: none;
+    }
+
+    &:has(input[value="duurzaam"]:checked) .duurzaam,
+    &:has(input[value="werkzaken"]:checked) .werkzaken,
+    &:has(input[value="burgerzaken"]:checked) .burgerzaken,
+    &:has(input[value="ondersteuning"]:checked) .ondersteuning,
+    &:has(input[value="buurtzaken"]:checked) .buurtzaken,
+    &:has(input[value="meldingen"]:checked) .meldingen,
+    &:has(input[value="informatief"]:checked) .informatief  {
+        display: flex;
+    }
+
+    &:has(input[value="all"]:checked) {
+        .duurzaam, .werkzaken, .burgerzaken, .ondersteuning, .buurtzaken, .meldingen, .informatief {
+            display: flex;
+            &[hidden] {
+                display: none;;
+            }
+        }
+    }
+
+    /* *********************** */
+    /* MARK: CSS DROPDOWN HACK */
+    /* *********************** */
+
+    label[for="togglePanel"] {
+        display: flex;
+        gap: 0.25em;
+        font-size: 1rem;
+        font-family: 'Geist';
+        width: 100%;
+        padding-left: var(--spacing-md);
+        padding-right: var(--spacing-md);
+        margin-bottom: var(--spacing-md);
+
+        cursor: pointer;
+
+        &::before {
+            content: 'Toon';
+        }
+
+    }
+
+    input[id="togglePanel"] {
+        width: 0;
+        height: 0;
+
+        &:checked ~ .filter-panel {
+            display:flex;
+        }
+
+        &:checked ~ label[for="togglePanel"]::before {
+            content: 'Verberg';
+        }
+
+        &:focus-visible + label[for="togglePanel"]  {
+            outline: 0.15rem solid var(--outline);
+        }
+    }
+
+    @media (min-width: 900px) {
+        label[for="togglePanel"] {
+            display: none;
+        }
+
+        input[id="togglePanel"] {
+            display: none;
+        
+            &:checked ~ .filter-panel {
+                display: flex;
+            }
+
+            & ~ .filter-panel {
+                display:flex;
+            }
+        }
+    }
+
+        /* ********************** */
+        /* MARK: FILTER ICON MASK */
+        /* ********************** */
+
+    div:nth-of-type(1) {
+        display: none;
+        gap: var(--spacing-xs);
+
+        > * {
+            height: fit-content;
+        }
+
+        fieldset:nth-of-type(2) {
+
+            /* Code/Design Review: Ik weet niet hoe ik dit moet ontwerpen zonder de mask property. */
+
+            @supports (mask: none) {
+
+                label {
+                    display: grid;
+                    grid-auto-flow: column;
+                    justify-content: start;
+                    align-items: center;
+                    transition-duration: 0.125s;
+                }
+
+                input {
+                    appearance: none;
+                    opacity: 0;
+                    width: 0;
+                    height: 0;
+                }
+
+                label:has(input:checked) {
+                    &::after {
+                        background-color: var(--accent);
+                        transition-duration: 0.125s;
+                    }
+                    &::before {
+                        background-color: var(--accent-text);
+                    }
+                }
+
+                label::before {
+                    content: '' / 'Voorbeeld';
+                    display: inline-block;
+                    width: 2rem;
+                    height: 2rem;
+
+                    filter: none;
+                    background-image: none;
+                    background-color: var(--fg-1);
+
+                    mask-repeat: no-repeat;
+                    mask-position: center;
+                    mask-size: contain;
+                    z-index: 1;
+                }
+
+                label:nth-of-type(1)::before {
+                    mask-image: url("../iconen/line/monitorduurzaamheid.svg");
+
+                }
+
+                label:nth-of-type(2)::before {
+                    mask-image: url("../iconen/regular/monitorduurzaamheid.svg");
+                }
+
+                label:nth-of-type(3)::before {
+                    mask-image: url("../iconen/fill/monitorduurzaamheid.svg");
+                }
+
+                label:nth-of-type(4)::before {
+                    mask-image: url("../iconen/diapositive/monitorduurzaamheid.svg");
+                    background-color: var(--bg-2);
+
+                    z-index: 2
+                }
+
+                label:nth-of-type(4){
+                
+                    &::after {
+                        content: '';
+                        position: absolute;
+                        width: 2em;
+                        height: 2em;
+                        border-radius: var(--spacing-xs);
+                        background-color: var(--fg-2);
+                        transition-duration: 0.125s;
+
+                        z-index: 1;
+                    }
+                }
+
+
+            }
+        }
+    }
+
+    /* **************** */
+    /* MARK: ICONS GRID */
+    /* **************** */
+
+    ul {
+        list-style: none;
+        padding: 0;
+
+        display:grid;
+        grid-template-columns: repeat(auto-fit, 8rem);
+        justify-content: start;
+        align-items: center;
+        gap: var(--spacing-md);
+
+        button {
+            direction:ltr;
+            aspect-ratio: 1 / 1;
+            width: 8rem;
+            height: 8rem;
+
+            display: flex;
+            flex-direction: column;
+
+            row-gap: var(--spacing-sm);
+
+            > svg {
+                fill: var(--fg-0);
+                aspect-ratio: 1 / 1;
+                width: 50%;
+                height: 50%;
+            }
+            
+            &:hover {
+                box-shadow: 0.25rem 0.25rem 0rem 0rem var(--accent);
+            }
+        }
+    }
+}
+
+
+
+.diapositive {
+    transition-duration: 0.125s;
+
+    svg { 
+        background-color: var(--fg-2);
+        border-radius: var(--rounded-sm);
+
+        path {
+            fill: var(--bg-2);
+        }
+    }
+
+    &:hover svg {
+        background-color: var(--accent);
+
+        path {
+            fill: var(--accent-text);
+        }
+    }
+}
+
+/* ₍^. .^₎Ⳋ */
