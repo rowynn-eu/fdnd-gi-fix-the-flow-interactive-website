@@ -63,7 +63,7 @@ main > section:nth-of-type(2) {
     /* MARK: FILTER ICON MASK */
     /* ********************** */
 
-    div:nth-of-type(2).filter-panel {
+    .filter-panel {
         display: flex;
         padding: var(--spacing-md);
         background: var(--bg-1);
@@ -157,6 +157,10 @@ main > section:nth-of-type(2) {
 
 
             }
+        }
+
+        &.is-hidden {
+            display: none;
         }
     }
 

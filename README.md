@@ -39,6 +39,9 @@ De website is gebouwd met [HTML](#HTML), [CSS](#CSS) en [JavaScript](#JavaScript
 
 ## Bronnen
 
+- [Arrow Functions (W3Schools)](https://www.w3schools.com/js/js_arrow_function.asp)
+- [Arrow Functions (MDN)](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/Arrow_functions)
+
 ## Licentie
 
 De instructie vind je in: [WIKI](https://github.com/fdnd-task/fix-the-flow-interactive-website/wiki)
