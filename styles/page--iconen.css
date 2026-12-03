@@ -5,12 +5,12 @@ main > section:nth-of-type(2) {
     /* ********************** */
 
 
-    &:has(input[value="regular"]:not(:checked)) .icons-regular,
+    /* &:has(input[value="regular"]:not(:checked)) .icons-regular,
     &:has(input[value="line"]:not(:checked)) .icons-line,
     &:has(input[value="fill"]:not(:checked)) .icons-fill,
     &:has(input[value="diapositive"]:not(:checked)) .icons-diapositive {
         display: none;
-    }
+    } */
 
     &:has(input[value="z-a"]:checked) ul {
         direction:rtl;
@@ -40,78 +40,41 @@ main > section:nth-of-type(2) {
         }
     }
 
-    /* *********************** */
-    /* MARK: CSS DROPDOWN HACK */
-    /* *********************** */
+    /* ****************** */
+    /* MARK: SEARCH PANEL */
+    /* ****************** */
 
-    label[for="togglePanel"] {
+    .search-panel {
+        display: grid;
+        grid-template-columns: 9fr 1fr;
+        justify-content: space-between;
+        align-items: center;
+        gap: var(--spacing-md);
+
+        button {
+            height: 36px;
+            width: 36px;
+        }
+
+
+    }
+
+    /* ********************** */
+    /* MARK: FILTER ICON MASK */
+    /* ********************** */
+
+    .filter-panel {
         display: flex;
-        gap: 0.25em;
-        font-size: 1rem;
-        font-family: 'Geist';
-        width: 100%;
-        padding-left: var(--spacing-md);
-        padding-right: var(--spacing-md);
-        margin-bottom: var(--spacing-md);
-
-        cursor: pointer;
-
-        &::before {
-            content: 'Toon';
-        }
-
-    }
-
-    input[id="togglePanel"] {
-        width: 0;
-        height: 0;
-
-        &:checked ~ .filter-panel {
-            display:flex;
-        }
-
-        &:checked ~ label[for="togglePanel"]::before {
-            content: 'Verberg';
-        }
-
-        &:focus-visible + label[for="togglePanel"]  {
-            outline: 0.15rem solid var(--outline);
-        }
-    }
-
-    @media (min-width: 900px) {
-        label[for="togglePanel"] {
-            display: none;
-        }
-
-        input[id="togglePanel"] {
-            display: none;
+        padding: var(--spacing-md);
+        background: var(--bg-1);
         
-            &:checked ~ .filter-panel {
-                display: flex;
-            }
-
-            & ~ .filter-panel {
-                display:flex;
-            }
-        }
-    }
-
-        /* ********************** */
-        /* MARK: FILTER ICON MASK */
-        /* ********************** */
-
-    div:nth-of-type(1) {
-        display: none;
-        gap: var(--spacing-xs);
+        gap: var(--spacing-sm);
 
         > * {
             height: fit-content;
         }
 
-        fieldset:nth-of-type(2) {
-
-            /* Code/Design Review: Ik weet niet hoe ik dit moet ontwerpen zonder de mask property. */
+        fieldset:nth-of-type(1) {
 
             @supports (mask: none) {
 
@@ -171,7 +134,7 @@ main > section:nth-of-type(2) {
 
                 label:nth-of-type(4)::before {
                     mask-image: url("../iconen/diapositive/monitorduurzaamheid.svg");
-                    background-color: var(--bg-2);
+                    background-color: var(--bg-1);
 
                     z-index: 2
                 }
@@ -206,7 +169,8 @@ main > section:nth-of-type(2) {
 
         display:grid;
         grid-template-columns: repeat(auto-fit, 8rem);
-        justify-content: start;
+        width: 100%;
+        justify-content: center;
         align-items: center;
         gap: var(--spacing-md);
 
@@ -241,11 +205,11 @@ main > section:nth-of-type(2) {
     transition-duration: 0.125s;
 
     svg { 
-        background-color: var(--fg-2);
+        background-color: var(--fg-0);
         border-radius: var(--rounded-sm);
 
         path {
-            fill: var(--bg-2);
+            fill: var(--bg-0);
         }
     }
 

@@ -155,4 +155,10 @@
     h3, .heading-small {
         font-size: clamp(1rem, 0.931rem + 0.3448vw, 1.125rem);
     }
+
+    .label-filter {
+        align-content: center;
+        min-height:40px;
+        background: var(--bg-2);
+    }
 }

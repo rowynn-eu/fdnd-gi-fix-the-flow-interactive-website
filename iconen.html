@@ -125,72 +125,32 @@
                     Iconenoverzicht
                 </h2>
 
-                <search class="search-style" hidden>
-                    <form action="./iconen.html#overzicht" id="searchForm">
-                        <label>
-                            <span>Zoeken</span>
-                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48">
-                            <title>Zoeken</title>
-                                <path d="m40.43 35.48-10.4-10.37a1.983 1.983 0 0 0-2.82 0l-.35.35-1.28-1.28a10.45 10.45 0 0 0 2.42-6.7c0-5.79-4.71-10.5-10.5-10.5S7 11.69 7 17.48s4.71 10.5 10.5 10.5c2.53 0 4.85-.9 6.66-2.39l1.28 1.28-.35.35c-.78.78-.78 2.05 0 2.83l10.4 10.37c.39.39.9.59 1.41.59s1.02-.2 1.41-.59l2.12-2.12a1.983 1.983 0 0 0 0-2.82Zm-22.94-9.49c-4.69 0-8.5-3.81-8.5-8.5s3.81-8.5 8.5-8.5 8.5 3.81 8.5 8.5-3.81 8.5-8.5 8.5Zm11.13.53 6.99 6.96-2.12 2.12-6.99-6.96 2.12-2.12Zm8.28 12.49-2-2 2.12-2.12 2 2-2.12 2.12Z"/>
-                            </svg> 
-                            <input type="search" spellcheck="true" id="searchInput" name="q" placeholder="Zoek een icoon... (bv. afval, paspoort, parkeren)">
-                        </label>
-                    </form>
-                </search>
+                <div class="search-panel">
+                    <search class="search-style" hidden>
+                        <form action="./iconen.html#overzicht" id="searchForm">
+                            <label>
+                                <span>Zoeken</span>
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48">
+                                <title>Zoeken</title>
+                                    <path d="m40.43 35.48-10.4-10.37a1.983 1.983 0 0 0-2.82 0l-.35.35-1.28-1.28a10.45 10.45 0 0 0 2.42-6.7c0-5.79-4.71-10.5-10.5-10.5S7 11.69 7 17.48s4.71 10.5 10.5 10.5c2.53 0 4.85-.9 6.66-2.39l1.28 1.28-.35.35c-.78.78-.78 2.05 0 2.83l10.4 10.37c.39.39.9.59 1.41.59s1.02-.2 1.41-.59l2.12-2.12a1.983 1.983 0 0 0 0-2.82Zm-22.94-9.49c-4.69 0-8.5-3.81-8.5-8.5s3.81-8.5 8.5-8.5 8.5 3.81 8.5 8.5-3.81 8.5-8.5 8.5Zm11.13.53 6.99 6.96-2.12 2.12-6.99-6.96 2.12-2.12Zm8.28 12.49-2-2 2.12-2.12 2 2-2.12 2.12Z"/>
+                                </svg> 
+                                <input type="search" spellcheck="true" id="searchInput" name="q" placeholder="Zoek een icoon... (bv. afval, paspoort, parkeren)">
+                            </label>
+                        </form>
+                    </search>
 
-                <input type="checkbox" name="toggle-filter" id="togglePanel" >
-                <label class="button accent" for="togglePanel">Filters</label>
+                    <button type="button">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <title>Filter Icoon</title>
+                            <path d="M3 18V16H9V18H3ZM3 13V11H15V13H3ZM3 8V6H21V8H3Z" fill="white"/>
+                        </svg>
+                        <span class="sr-only">Toon Filters</span></button>
+   
+                </div>
+
 
                 <div class="filter-panel">
                     
-                    <!-- *********** -->
-                    <!-- MARK: THEMA -->
-                    <!-- *********** -->
-
-                    <fieldset class="filter">
-                        <legend class="filter-legend">Thema</legend>
-
-                        <label class="label-filter">
-                            <input type="checkbox" name="checkbox-thema" value="all" checked>
-                            Alles
-                        </label>
-                        
-                        <label class="label-filter">
-                            <input type="checkbox" name="checkbox-thema" value="duurzaam">
-                            Duurzaamheid
-                        </label>
-
-                        <label class="label-filter">
-                            <input type="checkbox" name="checkbox-thema" value="werkzaken">
-                            Werkzaken
-                        </label>
-
-                        <label class="label-filter">
-                            <input type="checkbox" name="checkbox-thema" value="burgerzaken">
-                            Burgerzaken
-                        </label>
-
-                        <label class="label-filter">
-                            <input type="checkbox" name="checkbox-thema" value="ondersteuning">
-                            Ondersteuning
-                        </label>
-
-                        <label class="label-filter">
-                            <input type="checkbox" name="checkbox-thema" value="buurtzaken">
-                            Buurtzaken
-                        </label>
-
-                        <label class="label-filter">
-                            <input type="checkbox" name="checkbox-thema" value="meldingen">
-                            Meldingen
-                        </label>
-
-                        <label class="label-filter">
-                            <input type="checkbox" name="checkbox-thema" value="informatief">
-                            Informatief
-                        </label>
-                    </fieldset>
-
 
                     <!-- ************* -->
                     <!-- MARK: VARIANT -->
@@ -219,7 +179,7 @@
                             Diapositive
                         </label>
                     </fieldset>
-
+                    
 
                     <!-- ************** -->
                     <!-- MARK: FILTER -->
@@ -239,8 +199,69 @@
                         </label>
 
                         <label class="label-filter">
+                            <input type="radio" name="radio-sort" value="hot">
+                            Meest Gebruikt
+                        </label>
+
+                        <label class="label-filter">
                             <input type="radio" name="radio-sort" value="recent">
                             Recent
+                        </label>
+                    </fieldset>
+
+                    <!-- *********** -->
+                    <!-- MARK: THEMA -->
+                    <!-- *********** -->
+
+                    <fieldset class="filter">
+                        <legend class="filter-legend">Thema</legend>
+
+                        <label class="label-filter">
+                            <input type="checkbox" name="checkbox-thema" value="all" checked>
+                            Alles
+                        </label>
+                        
+                        <label class="label-filter">
+                            <input type="checkbox" name="checkbox-thema" value="duurzaam">
+                            Duurzaamheid
+                        </label>
+
+                        <label class="label-filter">
+                            <input type="checkbox" name="checkbox-thema" value="werkzaken">
+                            Werkzaken
+                        </label>
+
+                        <label class="label-filter">
+                            <input type="checkbox" name="checkbox-thema" value="burgerzaken">
+                            Burgerzaken
+                        </label>
+                    </fieldset>
+
+                    <!-- *********** -->
+                    <!-- MARK: THEMA -->
+                    <!-- *********** -->
+
+                    <fieldset class="filter">
+                        <legend class="filter-legend">Groep</legend>
+
+                        <label class="label-filter">
+                            <input type="checkbox" name="checkbox-thema" value="all" checked>
+                            Alles
+                        </label>
+                        
+                        <label class="label-filter">
+                            <input type="checkbox" name="checkbox-thema" value="figuren">
+                            Figuren
+                        </label>
+
+                        <label class="label-filter">
+                            <input type="checkbox" name="checkbox-thema" value="objecten">
+                            Objecten
+                        </label>
+
+                        <label class="label-filter">
+                            <input type="checkbox" name="checkbox-thema" value="meldingen">
+                            Meldingen
                         </label>
                     </fieldset>
                 </div>
