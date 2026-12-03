@@ -1,12 +1,12 @@
 // Geschreven door Krijn Hoetmer tijdens de les, Woensdag 25 nov
 
 // Stap 1. Definieer de zoek element
-const iconSearch = document.querySelector("#searchInput");
+const searchInput = document.querySelector("#searchInput");
 
 // Stap 2. Definieer de buttons met de iconen
 const iconButtons = document.querySelectorAll("#iconenOverzicht li");
 
-iconSearch.addEventListener('input', function(ev) {
+searchInput.addEventListener('input', function(ev) {
     let searchText = this.value.toLowerCase();
     searchText = searchText.replace(' ', '');
 
@@ -15,6 +15,6 @@ iconSearch.addEventListener('input', function(ev) {
     })
 })
 
-iconSearch.closest('search').hidden = false;
+searchInput.closest('search').hidden = false;
 
 // ********************************************************

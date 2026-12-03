@@ -5,12 +5,12 @@ main > section:nth-of-type(2) {
     /* ********************** */
 
 
-    /* &:has(input[value="regular"]:not(:checked)) .icons-regular,
+    &:has(input[value="regular"]:not(:checked)) .icons-regular,
     &:has(input[value="line"]:not(:checked)) .icons-line,
     &:has(input[value="fill"]:not(:checked)) .icons-fill,
     &:has(input[value="diapositive"]:not(:checked)) .icons-diapositive {
         display: none;
-    } */
+    }
 
     &:has(input[value="z-a"]:checked) ul {
         direction:rtl;
@@ -63,11 +63,12 @@ main > section:nth-of-type(2) {
     /* MARK: FILTER ICON MASK */
     /* ********************** */
 
-    .filter-panel {
+    div:nth-of-type(2).filter-panel {
         display: flex;
         padding: var(--spacing-md);
         background: var(--bg-1);
         
+        width: fit-content;
         gap: var(--spacing-sm);
 
         > * {
@@ -168,22 +169,22 @@ main > section:nth-of-type(2) {
         padding: 0;
 
         display:grid;
-        grid-template-columns: repeat(auto-fit, 8rem);
+        grid-template-columns: repeat(auto-fit, 7rem);
         width: 100%;
-        justify-content: center;
+        justify-content: start;
         align-items: center;
-        gap: var(--spacing-md);
+        gap: var(--spacing-sm);
 
         button {
             direction:ltr;
             aspect-ratio: 1 / 1;
-            width: 8rem;
-            height: 8rem;
+            width: 7rem;
+            height: 7rem;
 
             display: flex;
             flex-direction: column;
 
-            row-gap: var(--spacing-sm);
+            row-gap: var(--spacing-xs);
 
             > svg {
                 fill: var(--fg-0);
@@ -222,4 +223,7 @@ main > section:nth-of-type(2) {
     }
 }
 
+.is-hidden {
+    display:none;
+}
 /* ₍^. .^₎Ⳋ */
