@@ -3,7 +3,7 @@ const menuButton = document.querySelector("#mobileMenu")
 
 menuButton.addEventListener("click", toggleMenu);
 
-document.addEventListener("keydown", keyToggleMenu)
+menuButton.addEventListener("keydown", keyToggleMenu)
 
 function toggleMenu() {
     menuNav.classList.toggle("is-open")
