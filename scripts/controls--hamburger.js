@@ -1,20 +1,15 @@
 const menuNav = document.querySelector("nav")
-const menuClick = document.querySelector("#mobileMenu")
+const menuButton = document.querySelector("#mobileMenu")
 
-// Menu Button met Arrow Function!
-// https://www.w3schools.com/js/js_arrow_function.asp
-menuClick.addEventListener("click", () => menuNav.classList.toggle("is-open"));
+menuButton.addEventListener("click", toggleMenu);
 
+document.addEventListener("keydown", keyToggleMenu)
 
-/* menuClick.addEventListener("click", openMenu)
-
-function openMenu() {
+function toggleMenu() {
     menuNav.classList.toggle("is-open")
-} */
+}
 
-
-// if (menuNav.classList.contains("is-open")) {
-//     console.log("is-open true")
-// } else {
-//     console.log("is-open false")
-// }
+function keyToggleMenu(event) {
+    if (event.key === "Escape")
+    {toggleMenu()}
+}
