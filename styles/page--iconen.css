@@ -17,10 +17,13 @@ main > section:nth-of-type(2) {
         justify-content: end;
     }
 
-    .personage, .object, .figuur, .toptaak, .informatief, .decoratief {
+    .duurzaam .werkzaak .burgerzaak .personage, .object, .figuur, .toptaak, .informatief, .decoratief {
         display: none;
     }
 
+    &:has(input[value="duurzaam"]:checked) .duurzaam,
+    &:has(input[value="werkzaak"]:checked) .werkzaak,
+    &:has(input[value="burgerzaak"]:checked) .burgerzaak,
     &:has(input[value="personage"]:checked) .personage,
     &:has(input[value="object"]:checked) .object,
     &:has(input[value="figuur"]:checked) .figuur,
@@ -31,7 +34,7 @@ main > section:nth-of-type(2) {
     }
 
     &:has(input[value="all-a"]:checked) {
-        .personage, .object, .figuur{
+        .duurzaam, .werkzaak, .bugrezaak{
             display: flex;
             &[hidden] {
                 display: none;;
@@ -40,6 +43,15 @@ main > section:nth-of-type(2) {
     }
 
     &:has(input[value="all-b"]:checked) {
+        .personage, .object, .figuur{
+            display: flex;
+            &[hidden] {
+                display: none;;
+            }
+        }
+    }
+
+    &:has(input[value="all-c"]:checked) {
         .toptaak, .informatief, .decoratief {
             display: flex;
             &[hidden] {
@@ -48,22 +60,6 @@ main > section:nth-of-type(2) {
         }
     }
 
-    /*
-    
-    personage top taak
-    
-    figuur informatief
-
-    figuur decoratief
-
-    figuur informatief
-
-    object informatief
-
-    object informatief toptaak
-    
-    
-    */
 
     /* ****************** */
     /* MARK: SEARCH PANEL */
