@@ -17,28 +17,53 @@ main > section:nth-of-type(2) {
         justify-content: end;
     }
 
-    .duurzaam, .werkzaken, .burgerzaken, .ondersteuning, .buurtzaken, .meldingen, .informatief {
+    .personage, .object, .figuur, .toptaak, .informatief, .decoratief {
         display: none;
     }
 
-    &:has(input[value="duurzaam"]:checked) .duurzaam,
-    &:has(input[value="werkzaken"]:checked) .werkzaken,
-    &:has(input[value="burgerzaken"]:checked) .burgerzaken,
-    &:has(input[value="ondersteuning"]:checked) .ondersteuning,
-    &:has(input[value="buurtzaken"]:checked) .buurtzaken,
-    &:has(input[value="meldingen"]:checked) .meldingen,
-    &:has(input[value="informatief"]:checked) .informatief  {
+    &:has(input[value="personage"]:checked) .personage,
+    &:has(input[value="object"]:checked) .object,
+    &:has(input[value="figuur"]:checked) .figuur,
+    &:has(input[value="toptaak"]:checked) .toptaak,
+    &:has(input[value="infomratief"]:checked) .informatief,
+    &:has(input[value="decoratief"]:checked) .decoratief  {
         display: flex;
     }
 
-    &:has(input[value="all"]:checked) {
-        .duurzaam, .werkzaken, .burgerzaken, .ondersteuning, .buurtzaken, .meldingen, .informatief {
+    &:has(input[value="all-a"]:checked) {
+        .personage, .object, .figuur{
             display: flex;
             &[hidden] {
                 display: none;;
             }
         }
     }
+
+    &:has(input[value="all-b"]:checked) {
+        .toptaak, .informatief, .decoratief {
+            display: flex;
+            &[hidden] {
+                display: none;;
+            }
+        }
+    }
+
+    /*
+    
+    personage top taak
+    
+    figuur informatief
+
+    figuur decoratief
+
+    figuur informatief
+
+    object informatief
+
+    object informatief toptaak
+    
+    
+    */
 
     /* ****************** */
     /* MARK: SEARCH PANEL */

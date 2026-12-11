@@ -4,7 +4,7 @@
 const searchInput = document.querySelector("#searchInput");
 
 // Stap 2. Definieer de buttons met de iconen
-const iconButtons = document.querySelectorAll("#iconenOverzicht li");
+const iconButtons = document.querySelectorAll("#overzicht li");
 
 searchInput.addEventListener('input', function(ev) {
     let searchText = this.value.toLowerCase();
