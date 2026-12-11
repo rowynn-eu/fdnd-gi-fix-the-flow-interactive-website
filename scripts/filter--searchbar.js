@@ -1,10 +1,9 @@
 // Geschreven door Krijn Hoetmer tijdens de les, Woensdag 25 nov
 
-// Stap 1. Definieer de zoek element
 const searchInput = document.querySelector("#searchInput");
-
-// Stap 2. Definieer de buttons met de iconen
 const iconButtons = document.querySelectorAll("#overzicht li");
+
+searchInput.closest('search').hidden = false;
 
 searchInput.addEventListener('input', function(ev) {
     let searchText = this.value.toLowerCase();
@@ -14,7 +13,5 @@ searchInput.addEventListener('input', function(ev) {
         button.hidden = !button.textContent.trim().toLowerCase().includes(searchText);
     })
 })
-
-searchInput.closest('search').hidden = false;
-
 // ********************************************************
+// Knoppen worden eerst opgezocht, daarna wordt de DOM gewijzigd.
