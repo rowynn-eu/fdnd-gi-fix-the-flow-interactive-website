@@ -93,24 +93,7 @@
                             </label>
                         </form>
                     </search>
-
-                    <label hidden>
-                        <span>Meer Filters</span>
-                        <button type="button" id="toggleFilterPanel">
-                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                <title>Filter Icoon</title>
-                                <path d="M3 18V16H9V18H3ZM3 13V11H15V13H3ZM3 8V6H21V8H3Z" fill="white"/>
-                            </svg>
-                            <span class="sr-only">Toon Filters</span>
-                        </button>
-                    </label>
-                </div>
-
-                <div class="filter-couple">
-                    <!-- ************* -->
-                    <!-- MARK: VARIANT -->
-                    <!-- ************* -->
-
+                    
                     <fieldset class="filter-variant">
                         <legend>Variant Kiezen</legend>
 
@@ -134,117 +117,132 @@
                             Diapositive
                         </label>
                     </fieldset>
+                    
+                    <label hidden>
+                        <span>Meer Filters</span>
+                        <button type="button" id="toggleFilterPanel">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <title>Filter Icoon</title>
+                                <path d="M3 18V16H9V18H3ZM3 13V11H15V13H3ZM3 8V6H21V8H3Z" fill="white"/>
+                            </svg>
+                            <span class="sr-only">Toon Filters</span>
+                        </button>
+                    </label>                    
+                </div>
 
-                    <div class="filter-panel is-hidden">
-                            
-                        <!-- ************** -->
-                        <!-- MARK: FILTER -->
-                        <!-- ************** -->
 
-                        <fieldset>
-                            <legend>Sorteer</legend>
+                <!-- ************* -->
+                <!-- MARK: VARIANT -->
+                <!-- ************* -->
+                <div class="filter-panel is-hidden">
+                        
+                    <!-- ************** -->
+                    <!-- MARK: FILTER -->
+                    <!-- ************** -->
 
-                            <label class="label-filter">
-                                <input type="radio" name="radio-sort" value="a-z" checked>
-                                A-Z
-                            </label>
+                    <fieldset>
+                        <legend>Sorteer</legend>
 
-                            <label class="label-filter">
-                                <input type="radio" name="radio-sort" value="z-a">
-                                Z-A
-                            </label>
+                        <label class="label-filter">
+                            <input type="radio" name="radio-sort" value="a-z" checked>
+                            A-Z
+                        </label>
 
-                            <label class="label-filter">
-                                <input type="radio" name="radio-sort" value="hot">
-                                Meest Gebruikt
-                            </label>
+                        <label class="label-filter">
+                            <input type="radio" name="radio-sort" value="z-a">
+                            Z-A
+                        </label>
 
-                            <label class="label-filter">
-                                <input type="radio" name="radio-sort" value="recent">
-                                Recent
-                            </label>
-                        </fieldset>
+                        <label class="label-filter">
+                            <input type="radio" name="radio-sort" value="hot">
+                            Meest Gebruikt
+                        </label>
 
-                        <!-- *********** -->
-                        <!-- MARK: THEMA -->
-                        <!-- *********** -->
+                        <label class="label-filter">
+                            <input type="radio" name="radio-sort" value="recent">
+                            Recent
+                        </label>
+                    </fieldset>
 
-                        <fieldset class="filter">
-                            <legend class="filter-legend">Thema</legend>
+                    <!-- *********** -->
+                    <!-- MARK: THEMA -->
+                    <!-- *********** -->
 
-                            <label class="label-filter">
-                                <input type="checkbox" name="checkbox-thema" value="all-a" checked>
-                                Alles
-                            </label>
-                            
-                            <label class="label-filter">
-                                <input type="checkbox" name="checkbox-thema" value="duurzaam">
-                                Duurzaamheid
-                            </label>
+                    <fieldset class="filter">
+                        <legend class="filter-legend">Thema</legend>
 
-                            <label class="label-filter">
-                                <input type="checkbox" name="checkbox-thema" value="werkzaak">
-                                Werkzaken
-                            </label>
+                        <label class="label-filter">
+                            <input type="checkbox" name="checkbox-thema" value="all-a" checked>
+                            Alles
+                        </label>
+                        
+                        <label class="label-filter">
+                            <input type="checkbox" name="checkbox-thema" value="duurzaam">
+                            Duurzaamheid
+                        </label>
 
-                            <label class="label-filter">
-                                <input type="checkbox" name="checkbox-thema" value="burgerzaak">
-                                Burgerzaken
-                            </label>
-                        </fieldset>
+                        <label class="label-filter">
+                            <input type="checkbox" name="checkbox-thema" value="werkzaak">
+                            Werkzaken
+                        </label>
 
-                        <!-- *********** -->
-                        <!-- MARK: Groep -->
-                        <!-- *********** -->
+                        <label class="label-filter">
+                            <input type="checkbox" name="checkbox-thema" value="burgerzaak">
+                            Burgerzaken
+                        </label>
+                    </fieldset>
 
-                        <fieldset class="filter">
-                            <legend class="filter-legend">Groep</legend>
+                    <!-- *********** -->
+                    <!-- MARK: Groep -->
+                    <!-- *********** -->
 
-                            <label class="label-filter">
-                                <input type="checkbox" name="checkbox-thema" value="all-b" checked>
-                                Alles
-                            </label>
-                            
-                            <label class="label-filter">
-                                <input type="checkbox" name="checkbox-thema" value="personage">
-                                Personage
-                            </label>
+                    <fieldset class="filter">
+                        <legend class="filter-legend">Groep</legend>
 
-                            <label class="label-filter">
-                                <input type="checkbox" name="checkbox-thema" value="object">
-                                Objecten
-                            </label>
+                        <label class="label-filter">
+                            <input type="checkbox" name="checkbox-thema" value="all-b" checked>
+                            Alles
+                        </label>
+                        
+                        <label class="label-filter">
+                            <input type="checkbox" name="checkbox-thema" value="personage">
+                            Personage
+                        </label>
 
-                            <label class="label-filter">
-                                <input type="checkbox" name="checkbox-thema" value="figuur">
-                                Figuur
-                            </label>
-                        </fieldset>
+                        <label class="label-filter">
+                            <input type="checkbox" name="checkbox-thema" value="object">
+                            Objecten
+                        </label>
 
-                        <fieldset class="filter">
-                            <legend class="filter-legend">Functie</legend>
+                        <label class="label-filter">
+                            <input type="checkbox" name="checkbox-thema" value="figuur">
+                            Figuur
+                        </label>
+                    </fieldset>
 
-                            <label class="label-filter">
-                                <input type="checkbox" name="checkbox-thema" value="all-c" checked>
-                                Alles
-                            </label>
-                            
-                            <label class="label-filter">
-                                <input type="checkbox" name="checkbox-thema" value="toptaak">
-                                Toptaken
-                            </label>
+                    <fieldset class="filter">
+                        <legend class="filter-legend">Functie</legend>
 
-                            <label class="label-filter">
-                                <input type="checkbox" name="checkbox-thema" value="informatief">
-                                Informatief
-                            </label>
+                        <label class="label-filter">
+                            <input type="checkbox" name="checkbox-thema" value="all-c" checked>
+                            Alles
+                        </label>
+                        
+                        <label class="label-filter">
+                            <input type="checkbox" name="checkbox-thema" value="toptaak">
+                            Toptaken
+                        </label>
 
-                            <label class="label-filter">
-                                <input type="checkbox" name="checkbox-thema" value="decoratief">
-                                Decoratief
-                            </label>
-                        </fieldset>
-                    </div>
+                        <label class="label-filter">
+                            <input type="checkbox" name="checkbox-thema" value="informatief">
+                            Informatief
+                        </label>
+
+                        <label class="label-filter">
+                            <input type="checkbox" name="checkbox-thema" value="decoratief">
+                            Decoratief
+                        </label>
+                    </fieldset>
                 </div>
 
                  
@@ -306,6 +304,7 @@
                             <span>Geld</span>
                         </button>
                     </li>
+                    
                 </ul>
 
                 <!-- ******************** -->
