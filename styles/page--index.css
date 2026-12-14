@@ -37,11 +37,41 @@ main {
         }
     }
 
+    /* ************ */
+    /* MARK: RECENT */
+    /* ************ */
+
+    section:nth-of-type(1) > ul {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, 6rem);
+            gap: var(--spacing-sm);
+
+            svg {width: 3rem;}
+
+            li {
+                display: inherit;
+                place-items: center;
+                background: var(--bg-1);
+                border-radius: var(--rounded-xs);
+            }
+
+            li:last-child {
+                background:none;
+                grid-column: span 2;
+                place-items: unset;
+            }
+
+            @media (min-width: 600px) {
+                grid-template-columns: repeat(5, 1fr);
+            }
+        }
+
+
     /* ************* */
     /* MARK: GEBRUIK */
     /* ************* */
 
-    section:nth-of-type(1) > article {
+    section:nth-of-type(2) > article {
         background-color: var(--bg-1);
         background-image: linear-gradient(to bottom, var(--bg-1) 90%, var(--accent) 0%);
         border-radius: var(--rounded-xs);
@@ -68,35 +98,6 @@ main {
             border-radius: 0 0 var(--rounded-xs) var(--rounded-xs);
         }
     }
-
-    /* ************ */
-    /* MARK: RECENT */
-    /* ************ */
-
-    section:nth-of-type(2) > ul {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, 6rem);
-            gap: var(--spacing-sm);
-
-            svg {width: 3rem;}
-
-            li {
-                display: inherit;
-                place-items: center;
-                background: var(--bg-1);
-                border-radius: var(--rounded-xs);
-            }
-
-            li:last-child {
-                background:none;
-                grid-column: span 2;
-                place-items: unset;
-            }
-
-            @media (min-width: 600px) {
-                grid-template-columns: repeat(5, 1fr);
-            }
-        }
 
     /* ****************** */
     /* MARK: ILLUSRTATIES */
