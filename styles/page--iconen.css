@@ -153,6 +153,11 @@ main {
                 &:focus {
                     translate: 0 -2px;
                 }
+
+                &:has(>input:focus-visible) {
+                    outline: .1em solid var(--outline);
+                    outline-offset: .1em;
+                }
             }
 
             @supports (mask: none) {
