@@ -1,4 +1,6 @@
 main { 
+
+    min-height: 100dvh;
     > section:nth-of-type(1) {
 
         /* ********************** */
@@ -110,9 +112,10 @@ main {
 
 
 
-        /* ********************** */
-        /* MARK: FILTER ICON MASK */
-        /* ********************** */
+        /* ****************** */
+        /* MARK: FILTER-PANEL */
+        /* ****************** */
+
 
         .extra-filter-panel, .filter-panel {
             display: flex;
@@ -174,6 +177,10 @@ main {
                 }
             }
 
+            /* ********************** */
+            /* MARK: FILTER ICON MASK */
+            /* ********************** */
+        
             @supports (mask: none) {
 
                 label {
@@ -303,11 +310,65 @@ main {
                 }
             }
         }
-    }
-    
+        
     section:nth-of-type(2) {
         margin-bottom: var(--spacing-xs)
     }
+
+    .icon-popover:popover-open {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        grid-template-areas: 
+        'basic info'
+        'buttons synonyms';
+        gap: var(--spacing-md);
+
+        position: fixed;
+        top: auto;
+        bottom: var(--spacing-md);
+        left: 0;
+        right: 0;
+        margin: 0 auto;
+
+        min-height: 10dvh;
+        width: min(100% - 2 * var(--spacing-md), 900px);
+
+        background-color: var(--bg-1);
+        border: 1px solid var(--fg-1);
+        border-radius: var(--rounded-xs);
+
+
+        .popover-basic {
+            grid-area: basic;
+            display: flex;
+            align-items: center;
+            gap: var(--spacing-md);
+        }
+
+        .popover-info {
+            margin-top: var(--spacing-md);
+            grid-area: info;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            grid-template-rows: auto auto;
+            grid-auto-flow: column;
+        }
+
+        .popover-buttons {
+            grid-area: buttons;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            
+            width: 100%;
+            gap: var(--spacing-md);
+        }
+
+        .popover-synonyms {
+            grid-area: synonyms;
+        }
+    }
+}
+
 
 
 

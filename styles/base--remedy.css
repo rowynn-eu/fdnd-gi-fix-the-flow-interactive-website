@@ -24,6 +24,10 @@
         & main {
             margin: 1rem;
         }
+
+        b, strong {
+            font-weight: 600;
+        }
     }
 
     img, picture, svg {
@@ -126,7 +130,7 @@
     /* **************** */
 
 @layer styleguide {
-    
+
     :is(button, .button) {
         appearance: none;
         display: flex;
