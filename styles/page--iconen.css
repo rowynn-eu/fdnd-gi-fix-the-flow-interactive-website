@@ -131,7 +131,21 @@ main {
             &.is-hidden {
                 display: none;
             }
+
+
+            label {
+
+                display: flex;
+                gap: var(--spacing-md);
+
+                input[type="range"] {
+                    cursor:pointer;
+                    font:inherit;
+                    accent-color:var(--accent);
+                }
+            }
         }
+    }
 
         .filter-variant {
             display: grid;
@@ -294,7 +308,7 @@ main {
     section:nth-of-type(2) {
         margin-bottom: var(--spacing-xs)
     }
-}
+
 
 
 

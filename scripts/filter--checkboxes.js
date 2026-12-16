@@ -11,7 +11,6 @@ function filterHandler(event) {
     if (event.target === allesBox) {
     for (const checkbox of checkboxes) {
         checkbox.checked = false;
-        console.log("test")
     }
     allesBox.checked = true;
     } else {
