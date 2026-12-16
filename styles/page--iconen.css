@@ -336,6 +336,8 @@ main {
         background-color: var(--bg-1);
         border: 1px solid var(--fg-1);
         border-radius: var(--rounded-xs);
+        transition: .125s ;
+        transition-behavior: allow-discrete;
 
 
         .popover-basic {

@@ -4,6 +4,9 @@ const fillIcons = document.querySelectorAll("#overzicht li button svg path");
 const darkMode = window.matchMedia("(prefers-color-scheme: dark");
 let pickedColor = false;
 
+// voor presentatie
+const modalIcon = document.querySelector("#aanmelden-modal div svg path")
+
 fillInput.addEventListener("input", colorHandler)
 fillContent.textContent = fillInput.value
 
@@ -14,10 +17,13 @@ function colorHandler(event) {
     const hexColor = event.target.value
     
     fillContent.textContent = hexColor
-    
+
     fillIcons.forEach(path => {
         path.style.fill = hexColor
     });
+
+    //voor presentatie
+    modalIcon.style.fill = hexColor
 }
 
 function setMode() {
@@ -26,3 +32,9 @@ function setMode() {
     fillContent.textContent = fillInput.value;
     console.log("Preferred mode detected and correct color applied")
 }
+
+
+
+
+
+
