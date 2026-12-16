@@ -29,13 +29,23 @@ De website is gebouwd met [HTML](#HTML), [CSS](#CSS) en [JavaScript](#JavaScript
 
 ### HTML
 
+
 #### 
 
 ### CSS
 
-#### UI
+#### Iconenoverzicht
 
 ### JavaScript
+
+#### Iconen Kleur kiezen
+
+#### Iconen Grootte kiezen
+
+#### Filter Panel
+
+#### Zoekbar
+
 
 ## Bronnen
 

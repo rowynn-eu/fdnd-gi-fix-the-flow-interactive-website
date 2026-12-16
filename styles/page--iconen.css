@@ -338,6 +338,7 @@ main {
         border-radius: var(--rounded-xs);
         transition: .125s ;
         transition-behavior: allow-discrete;
+        box-shadow: 0.25rem 0.25rem 0rem 0rem var(--accent);
 
 
         .popover-basic {
