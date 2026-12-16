@@ -22,10 +22,11 @@
         <link rel="shortcut icon" href="./assets/favicon.png" type="image/x-icon">
 
         <script src="./scripts/controls--hamburger.js" defer></script>
-        <script src="./scripts/filter--icons.js" defer></script>
+        <script src="./scripts/filter--iconFilter.js" defer></script>
         <script src="./scripts/filter--searchbar.js" defer></script>
         <script src="./scripts/filter--checkboxes.js" defer></script>
         <script src="./scripts/filter--iconSize.js" defer></script>
+        <script src="./scripts/filter--iconColor.js" defer></script>
 
     </head>
     <body>
@@ -246,7 +247,9 @@
                 </div>
 
                 <div class="filter-panel">
-                    <label>Grootte: <span id="pixelContent"></span><input id="pixelInput" type="range" value="48" min="16" max="72" step="1"></label>
+                    <label>Grootte:<span id="pixelContent"></span><input id="pixelInput" type="range" value="48" min="16" max="72" step="1"></label>
+
+                    <label>Kleur:<span id="fillContent"></span><input id="fillInput" value="#FFFFFF" type="color" name="fill"></label>
                 </div>
                  
                 <!-- ***************** -->
