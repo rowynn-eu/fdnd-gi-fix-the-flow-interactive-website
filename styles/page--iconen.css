@@ -114,7 +114,7 @@ main {
         /* MARK: FILTER ICON MASK */
         /* ********************** */
 
-        .filter-panel {
+        .extra-filter-panel, .filter-panel {
             display: flex;
             /* padding: var(--spacing-md); */
             /* background: var(--bg-1); */
@@ -205,22 +205,22 @@ main {
                 }
 
                 label:nth-of-type(1)::before {
-                    mask-image: url("../iconen/line/monitorduurzaamheid.svg");
+                    mask-image: url("../iconen/line/gebruikersvraag.svg");
 
                 }
 
                 label:nth-of-type(2)::before {
-                    mask-image: url("../iconen/regular/monitorduurzaamheid.svg");
+                    mask-image: url("../iconen/regular/gebruikersvraag.svg");
                 }
 
                 label:nth-of-type(3)::before {
-                    mask-image: url("../iconen/fill/monitorduurzaamheid.svg");
+                    mask-image: url("../iconen/fill/gebruikersvraag.svg");
                 }
 
                 label:nth-of-type(4) {
 
                     &::before {
-                        mask-image: url("../iconen/diapositive/monitorduurzaamheid.svg");
+                        mask-image: url("../iconen/diapositive/gebruikersvraag.svg");
                         background-color: var(--bg-1);
 
                         z-index: 2;
