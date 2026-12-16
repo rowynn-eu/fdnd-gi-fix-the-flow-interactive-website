@@ -285,7 +285,7 @@ main {
             width: 100%;
             justify-content: start;
             align-items: center;
-            gap: var(--spacing-sm);
+            gap: var(--spacing-md);
 
             button {
                 direction:ltr;
@@ -387,13 +387,13 @@ main {
         }
     }
 
-    &:hover svg {
+    /* &:hover svg {
         background-color: var(--accent);
 
         path {
             fill: var(--accent-text);
         }
-    }
+    } */
 }
 
 .is-hidden {
