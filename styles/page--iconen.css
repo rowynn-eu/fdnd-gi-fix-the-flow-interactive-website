@@ -135,6 +135,7 @@ main {
 
             label {
 
+                font-family: 'Geist';
                 display: flex;
                 gap: var(--spacing-md);
 
